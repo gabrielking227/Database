@@ -1,0 +1,4 @@
+kvdb
+data.db
+*.o
+.DS_Store
